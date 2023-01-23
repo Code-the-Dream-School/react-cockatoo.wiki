@@ -55,4 +55,4 @@ Each lesson is an individual assignment, but you will work out of the same repos
 | --- | --- | --- | --- |
 | 17 | Apr 26, 2023 | May 2, 2023 | **Final Project Work Completion**<br/>[Lesson 5.1 Instructions](https://learn.codethedream.org/react-js-final-project-rubric/)<br/>[Final Project Grading Rubric](https://github.com/Code-the-Dream-School/react-cockatoo/wiki/Grading-Rubric)|
 |    | May 3, 2023 | May 5, 2023 | **Final Project Presentations**<br/>2 nights of presentations, time TBD |
-|    | May 15, 2023 | May 11, 2023 | **Practicum**<br/>8 week small group project
+|    | May 15, 2023 | July 11, 2023 | **Practicum**<br/>8 week small group project

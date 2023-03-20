@@ -1,5 +1,5 @@
 This lesson will teach you the following:
-* React Router
+* React Router - a third-party library used to allow navigation in a single page site/app 
 
 ## Instructions
 ### Overview
